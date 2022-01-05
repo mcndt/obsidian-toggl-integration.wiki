@@ -27,6 +27,8 @@ This will result in something like this:
 
 Pretty neat! With just a two-word command, you can generate a highly informative overview right from Obsidian. I highly encourage you to try this yourself in your Obsidian client.
 
+Go [here](https://github.com/mcndt/obsidian-toggl-integration/wiki/Toggl-Query-Language-(TQL)-Reference) for the full documentation, or take a look at the examples below.
+
 ## More examples
 
 Here are some more use cases and examples of queries. Feel free to copy and paste these in your own Obsidian client to try for yourself.
