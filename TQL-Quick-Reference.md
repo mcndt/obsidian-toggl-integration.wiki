@@ -29,11 +29,12 @@ Queries must always have a report type and a time range. Query expressions must 
 - `PAST {int} {DAYS|WEEKS|MONTHS)`
 - `FROM {YYYY-MM-DD} TO {YYYY-MM-DD|TODAY}`
 
-**Project filter:**
+**Filtering results:**
 
-- `{INCLUDE|EXCLUDE} PROJECTS "project 1" [, "project 2", ...]`
+- `{INCLUDE|EXCLUDE} PROJECTS "project 1"[, "project 2", ...]`
+- `{INCLUDE|EXCLUDE} CLIENTS "Client A"[, "Client B", ...]`
 
-Project names must be encapsulated by double quotes. Project IDs from the Toggl API can also be used (without double quotes).
+Project and client names must be encapsulated by double quotes. Project IDs from the Toggl API can also be used (without double quotes).
 
 **Group by:**
 
