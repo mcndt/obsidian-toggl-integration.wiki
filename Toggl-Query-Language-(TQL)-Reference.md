@@ -103,9 +103,9 @@ INCLUDE PROJECTS "Reading"
 
 ## Grouping (only for list reports)
 
-By default, list reports are grouped by date and ordered chronologically. To group by project, the `GROUP BY` expression is used:
+By default, list reports are grouped by date and ordered chronologically. To group by project or client, the `GROUP BY` expression is used:
 
-`GROUP BY {DATE|PROJECT}`
+`GROUP BY {DATE|PROJECT|CLIENT}`
 
 **Example:**
 
