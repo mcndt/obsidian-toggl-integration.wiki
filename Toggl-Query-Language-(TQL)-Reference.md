@@ -83,9 +83,10 @@ Note that you don't need to start the different sections of the query on new lin
 
 By default, reports will include time entries from all projects under your configured workspace. This can be filtered by a filter expression:
 
-`{INCLUDE|EXCLUDE} PROJECTS "Project 1", "Project 2", 123456789`
+- `{INCLUDE|EXCLUDE} PROJECTS "Project 1", "Project 2", 123456789`
+- `{INCLUDE|EXCLUDE} CLIENTS "Client A", "Client B"` (only in v0.5.0 and higher)
 
-Projects can be identified by their name, or by their Toggl API ID (useful if you like changing project names but don't want your queries to break). Project names must be enclosed in double quotes.
+Projects can be identified by their name, or by their Toggl API ID (useful if you like changing project names but don't want your queries to break). Project names must be enclosed in double quotes. Clients can only be identified by their name (in double quotes).
 
 **Example:**
 
