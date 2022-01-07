@@ -38,7 +38,7 @@ Project and client names must be encapsulated by double quotes. Project IDs from
 
 **Group by:**
 
-- `GROUP BY {DATE|PROJECT}`
+- `GROUP BY {DATE|PROJECT|CLIENT}`
 
 **Sorting:**
 
