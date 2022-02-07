@@ -105,7 +105,22 @@ INCLUDE PROJECTS "Reading"
 
 You can filter by tags using the `{INCLUDE|EXCLUDE} TAGS` expression:
 
+- `INCLUDE TAGS #tag1, #tag2`
+- `EXCLUDE TAGS #tag1, #tag2`
 
+A query may contain both a list of tags to include and to exclude. The resulting report will contain all time entries that have at least one of the tags in the INCLUDE expression, and none of the tags in the EXCLUDE expression.
+
+**Example:**
+
+This query will list all time entries of this month that are tagged as #freelance or #consulting, but are not tagged as #billed:
+
+~~~
+```toggl
+SUMMARY MONTH
+INCLUDE TAGS #freelance, #consulting
+EXCLUDE TAGS #billed
+```
+~~~
 
 
 ## Grouping (only for list reports)
