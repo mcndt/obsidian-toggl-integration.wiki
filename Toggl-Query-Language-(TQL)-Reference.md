@@ -79,7 +79,7 @@ SUMMARY FROM 2021-12-01 TO 2021-12-31
 
 Note that you don't need to start the different sections of the query on new lines.
 
-## Filtering projects
+## Filtering projects and clients
 
 By default, reports will include time entries from all projects under your configured workspace. This can be filtered by a filter expression:
 
@@ -100,6 +100,13 @@ INCLUDE PROJECTS "Reading"
 ~~~
 
 (Note that the PROJECTS keyword is plural even when you only filter by one project!)
+
+## Filtering tags
+
+You can filter by tags using the `{INCLUDE|EXCLUDE} TAGS` expression:
+
+
+
 
 ## Grouping (only for list reports)
 
